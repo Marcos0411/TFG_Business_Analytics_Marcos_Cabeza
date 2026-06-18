@@ -1,0 +1,4 @@
+model,n_test,precision,recall,f1,roc_auc,average_precision,role
+Baseline rolling-3sigma,782,0.467,0.200,0.280,0.606,0.255,baseline_competitive
+Isolation Forest,782,0.647,0.629,0.638,0.883,0.590,model
+LSTM Autoencoder,753,0.697,0.657,0.677,0.930,0.651,model
